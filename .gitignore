@@ -3,3 +3,4 @@
 *.kicad_prl
 fp-info-cache
 .DS_Store
+.history/
